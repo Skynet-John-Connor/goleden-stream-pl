@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #111827; /* bg-gray-900 */
+  color: #f3f4f6; /* text-gray-100 */
+}
+
+.text-gold-500 {
+  color: #D4AF37;
+}
+
+.bg-gold-500 {
+  background-color: #D4AF37;
+}
+
+.bg-gold-600 {
+  background-color: #b89b32; /* A slightly darker gold for hover effects */
+}
+
+.ring-gold-500 {
+    --tw-ring-color: #D4AF37;
+}
